@@ -1,352 +1,580 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#13294b">
 <title>Syamala Devi, Advocate</title>
 <meta name="description" content="Smt. Nimmala Syamala Devi, B.A., B.L., Senior Advocate. Courts at Macherla and Gurazala, Palnadu District, Andhra Pradesh. Enrolment No. AP/167/1993.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.replace('no-js','js')</script>
 <style>
-/* VOICE formal and calm: an advocate's office, opened from her visiting card
-   IDEA the enamel nameplate outside her office in KCP Colony, Macherla
-   PICTURE the nameplate itself, large, brass rim and screws, on a maroon field
-   COLOUR white ground, navy #13294b fields, brushed steel #a3adb8 detail, WhatsApp green on its buttons only
+/* VOICE formal and calm, but alive: an advocate's office that feels like a polished phone app
+   IDEA the enamel nameplate outside her office, opened like a case file: the emblem is drawn, the plate is unveiled
+   PICTURE the nameplate on a deep navy field with slow drifting light; below it a live timeline of her day
+   COLOUR navy #13294b fields, brushed steel #a3adb8 detail, white cards on #f5f7fa, WhatsApp green on its buttons only
    TYPE Cinzel (engraved plate lettering) + Source Sans 3; Noto Serif / Sans Telugu
-   LAYOUT laptop: plate left, status and buttons right; phone: plate, status, buttons, then hours */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b111a);--ink:light-dark(#16202e,#e9eef5);--muted:light-dark(#556173,#a7b3c3);--rule:light-dark(#dfe4ea,#26313f);--tint:light-dark(#f3f5f8,#111a26);--mar:light-dark(#13294b,#0e1d35);--btn:light-dark(#13294b,#2c5491);--mtext:light-dark(#13294b,#a9c1e6);--metal:#a3adb8;--wa:#1d7a45;--field:light-dark(#ffffff,#111a26);--edge:light-dark(#c3ccd6,#36445a)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+   LAYOUT phone first: plate, status, actions, then cards you swipe; a dock of Call / WhatsApp / Book stays at the bottom */
+:root{color-scheme:light;--navy:#13294b;--navy-d:#0b1a31;--steel:#a3adb8;--ink:#141c29;--muted:#566275;--line:#e3e8ee;--bg:#f5f7fa;--wa:#1d7a45;--ease:cubic-bezier(.22,.8,.24,1);--r:18px;--g:max(5vw,16px)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Source Sans 3","Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip}
-body.lock{overflow:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Source Sans 3","Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+html.lock,html.lock body{overflow:hidden}
 [data-lang=en] [lang=te],[data-lang=te] [lang=en]{display:none!important}
-.disp,h2,.grp h3,.court b{font-family:"Cinzel","Noto Serif Telugu",Georgia,serif}
-[data-lang=te] .disp,[data-lang=te] h2,[data-lang=te] .grp h3,[data-lang=te] .court b{font-family:"Noto Serif Telugu","Cinzel",serif}
 a{color:inherit}
-h2{font-weight:600;font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
-[data-lang=te] h2{line-height:1.4;letter-spacing:0}
-h3{font-size:19px;margin:0 0 8px;font-weight:700}
-.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}
-.muted{color:var(--muted)}
+h2,h3{margin:0;text-wrap:balance}
+.disp,.h2,.pcard h3,.court b,.year b,.fname{font-family:"Cinzel","Noto Serif Telugu",Georgia,serif}
+[data-lang=te] .disp,[data-lang=te] .h2,[data-lang=te] .pcard h3,[data-lang=te] .court b,[data-lang=te] .fname{font-family:"Noto Serif Telugu","Cinzel",serif;letter-spacing:0}
+.h2{font-weight:600;font-size:clamp(28px,6.6vw,42px);line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
+[data-lang=te] .h2{line-height:1.38}
+.wrap{width:min(1180px,100% - 2*var(--g));margin-inline:auto}
+.lead{margin:10px 0 0;color:var(--muted);font-size:17px;max-width:60ch}
 .small{font-size:14px}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--rule)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;color:var(--mtext)}
+.muted{color:var(--muted)}
+main,.foot{transition:opacity .2s}
+.swap main,.swap .foot{opacity:0}
+
+/* header */
+.bar{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:14px;padding:10px var(--g);padding-top:calc(10px + env(safe-area-inset-top,0px));color:#fff;transition:background .35s,box-shadow .35s,color .35s}
+.bar.solid{background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);color:var(--navy);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;margin-right:auto}
 .brand svg{flex:none}
-.nav{display:flex;gap:22px;margin-left:auto}
-.nav a{text-decoration:none;color:var(--muted);font-weight:600;padding:10px 0}
-.nav a:hover{color:var(--ink)}
-@media(max-width:860px){.nav{display:none}}
-@media(max-width:560px){.hide-s{display:none}}
-.seg{display:inline-flex;flex:none;border:1px solid var(--rule);border-radius:999px;padding:3px}
-.seg button{font:inherit;font-weight:600;font-size:15px;min-height:38px;padding:0 14px;border:0;border-radius:999px;background:none;color:var(--muted);cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--btn);color:#fff}
-.hero{background:var(--mar);color:#f5f8fc}
-.hero-in{max-width:1240px;margin-inline:auto;display:grid;gap:28px}
-@media(min-width:900px){.hero-in{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:56px;align-items:center}}
-.plaque{color:#13294b;text-align:center;border:5px solid var(--metal);border-radius:6px;outline:1px solid #6b7684;outline-offset:-14px;padding:clamp(36px,5vw,58px) clamp(28px,5vw,58px);background:radial-gradient(circle at 20px 20px,#e9edf1 0 3px,#6b7684 4.5px,transparent 5.5px),radial-gradient(circle at calc(100% - 20px) 20px,#e9edf1 0 3px,#6b7684 4.5px,transparent 5.5px),radial-gradient(circle at 20px calc(100% - 20px),#e9edf1 0 3px,#6b7684 4.5px,transparent 5.5px),radial-gradient(circle at calc(100% - 20px) calc(100% - 20px),#e9edf1 0 3px,#6b7684 4.5px,transparent 5.5px),linear-gradient(165deg,#ffffff 0%,#f1f4f7 55%,#e1e6ec 100%);box-shadow:0 16px 0 -6px rgba(0,0,0,.25)}
+.nav{display:none;gap:26px}
+.nav a{text-decoration:none;font-weight:600;opacity:.85;padding:10px 0}
+.nav a:hover{opacity:1}
+@media(min-width:900px){.nav{display:flex}}
+.seg{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;flex:none;border-radius:999px;padding:3px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)}
+.seg button{position:relative;z-index:1;font:inherit;font-weight:700;font-size:14px;min-width:46px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:none;color:inherit;cursor:pointer;transition:color .3s}
+.seg-ind{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:#fff;transition:transform .4s var(--ease),background .3s}
+[data-lang=te] .seg-ind{transform:translateX(100%)}
+.seg button[aria-pressed=true]{color:var(--navy)}
+.bar.solid .seg,.seg.solid{background:#eef1f5;border-color:var(--line);color:var(--navy)}
+.bar.solid .seg-ind,.seg.solid .seg-ind{background:var(--navy)}
+.bar.solid .seg button[aria-pressed=true],.seg.solid button[aria-pressed=true]{color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 70% at 85% 0%,#22426f 0%,rgba(34,66,111,0) 60%),linear-gradient(170deg,#13294b 0%,#0b1a31 100%);color:#fff;padding:calc(86px + env(safe-area-inset-top,0px)) var(--g) 104px}
+.glow{position:absolute;width:560px;height:560px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(163,173,184,.28) 0%,rgba(163,173,184,0) 68%)}
+.g1{top:-220px;left:-200px;animation:drift 17s ease-in-out infinite alternate}
+.g2{bottom:-280px;right:-220px;animation:drift 21s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(110px,70px) scale(1.18)}}
+.hero-in{position:relative;max-width:1180px;margin-inline:auto;display:grid;gap:24px}
+@media(min-width:900px){.hero-in{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center}.hero{padding-bottom:128px}}
+.pw{will-change:transform}
+.plaque{position:relative;overflow:hidden;color:var(--navy);text-align:center;border:4px solid #b7c0ca;border-radius:8px;outline:1px solid #7d8896;outline-offset:-13px;padding:clamp(36px,9vw,58px) clamp(22px,5vw,52px);background:radial-gradient(circle at 19px 19px,#f1f3f6 0 3px,#7d8896 4.5px,transparent 5.5px),radial-gradient(circle at calc(100% - 19px) 19px,#f1f3f6 0 3px,#7d8896 4.5px,transparent 5.5px),radial-gradient(circle at 19px calc(100% - 19px),#f1f3f6 0 3px,#7d8896 4.5px,transparent 5.5px),radial-gradient(circle at calc(100% - 19px) calc(100% - 19px),#f1f3f6 0 3px,#7d8896 4.5px,transparent 5.5px),linear-gradient(165deg,#ffffff 0%,#f2f5f8 55%,#e2e7ed 100%);box-shadow:0 22px 34px -22px rgba(0,0,0,.7)}
+.plaque::after{content:"";position:absolute;top:-40%;bottom:-40%;left:-60%;width:40%;transform:rotate(18deg) translateX(-150%);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.9),rgba(255,255,255,0));pointer-events:none}
+.ready .plaque::after{animation:shine 7s 1.1s var(--ease) infinite}
+@keyframes shine{0%{transform:rotate(18deg) translateX(-150%)}20%,100%{transform:rotate(18deg) translateX(560%)}}
 .plaque .disp{text-shadow:0 1px 0 rgba(255,255,255,.9)}
-.pl-name{font-weight:600;font-size:clamp(25px,4.2vw,46px);line-height:1.12;text-wrap:balance}
+.pl-name{font-weight:600;font-size:clamp(26px,7vw,46px);line-height:1.12;text-wrap:balance}
 [data-lang=te] .pl-name{line-height:1.45}
-.pl-deg{font-weight:500;font-size:clamp(16px,1.8vw,20px);letter-spacing:.06em;margin-top:8px}
-.pl-rule{height:1px;width:min(70%,320px);margin:18px auto;background:linear-gradient(90deg,transparent,var(--metal),transparent)}
-.pl-role{font-weight:600;font-size:clamp(20px,2.6vw,28px);letter-spacing:.14em}
+.pl-deg{font-weight:500;font-size:clamp(15px,3.6vw,20px);letter-spacing:.06em;margin-top:8px}
+.pl-rule{height:1px;width:0;margin:16px auto;background:linear-gradient(90deg,transparent,#7d8896,transparent);transition:width 1.1s .5s var(--ease)}
+.ready .pl-rule{width:min(70%,320px)}
+.pl-role{font-weight:600;font-size:clamp(19px,4.6vw,28px);letter-spacing:.14em}
+.pl-sub{margin-top:10px;font-size:15.5px;color:#3e4b5e}
 [data-lang=te] .pl-role,[data-lang=te] .pl-deg{letter-spacing:0}
-.pl-sub{margin-top:10px;font-size:16px;color:#3e4b5e}
 .nw{white-space:nowrap}
 .act{display:grid;gap:12px;align-content:center}
-.status{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-weight:600;font-size:17px}
-.dot{width:12px;height:12px;border-radius:50%;background:#d8c7ca;flex:none;box-shadow:0 0 0 4px rgba(255,255,255,.14)}
-.dot.on{background:#7fe0a3}
-.dot.court{background:#f3c56f}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font:inherit;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.act-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.status{display:inline-flex;align-items:center;gap:10px;justify-self:start;margin:0 0 2px;padding:8px 16px 8px 13px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-weight:600;font-size:15px}
+.dot{position:relative;width:10px;height:10px;border-radius:50%;flex:none;background:#cfd6de;color:#cfd6de}
+.dot.on{background:#6ee7a0;color:#6ee7a0}
+.dot.court{background:#f2c46d;color:#f2c46d}
+.dot.on::after,.dot.court::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid currentColor;animation:ping 1.8s ease-out infinite}
+@keyframes ping{from{transform:scale(.5);opacity:.9}to{transform:scale(1.8);opacity:0}}
+.js .h-anim{opacity:0}
+.ready .h-anim{animation:up .85s var(--ease) both;animation-delay:calc(var(--i,0)*110ms)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border:0;border-radius:14px;font:inherit;font-weight:700;font-size:16.5px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .18s var(--ease),filter .2s;-webkit-user-select:none;user-select:none}
+.btn:active{transform:scale(.97)}
 .btn svg{flex:none}
-.btn:hover{filter:brightness(1.08)}
-.btn:focus-visible,.seg button:focus-visible,.linkbtn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4d8fe8;outline-offset:2px}
-.btn-light{background:#fff;color:#13294b}
+.btn-white{background:#fff;color:var(--navy)}
 .btn-wa{background:var(--wa);color:#fff}
-.btn-line{border-color:rgba(255,255,255,.6);color:#fff}
-.btn-mar{background:var(--btn);color:#fff}
-.act-num{margin:6px 0 0;font-size:15px;opacity:.92;overflow-wrap:anywhere}
-.two{max-width:1240px;margin-inline:auto;display:grid;gap:clamp(28px,5vw,64px)}
-@media(min-width:760px){.two{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
-.sched{list-style:none;margin:16px 0;padding:0;border-top:1px solid var(--rule)}
-.sched li{display:grid;grid-template-columns:minmax(10.5em,max-content) 1fr;gap:4px 18px;align-items:baseline;padding:14px 12px;border-bottom:1px solid var(--rule)}
-.sched b{font-size:clamp(20px,2.4vw,24px);white-space:nowrap;font-variant-numeric:tabular-nums}
-.sched li.now{background:var(--tint)}
-.now-b{display:none;margin-left:8px;font-style:normal;font-size:13px;font-weight:700;color:#fff;background:var(--btn);border-radius:999px;padding:1px 9px;vertical-align:2px}
-.sched li.now .now-b{display:inline-block}
-@media(max-width:520px){.sched li{grid-template-columns:1fr}}
-.office address{font-style:normal;font-size:18px;line-height:1.6;margin:8px 0 18px}
-.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0 0}
-.kv dt{color:var(--muted)}
-.kv dd{margin:0;font-weight:600;overflow-wrap:anywhere}
-@media(max-width:480px){.kv{grid-template-columns:1fr;gap:0}.kv dd{margin-bottom:10px}}
-.tint{background:var(--tint)}
-.lead{max-width:62ch;margin:0 0 24px;font-size:17px}
-#bk{display:grid;gap:6px;align-content:start}
-#bk label,#bk legend{font-weight:600;margin-top:10px}
-#bk input,#bk select,#bk textarea{font:inherit;font-size:16px;width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--edge);border-radius:8px;background:var(--field);color:var(--ink)}
-#bk textarea{resize:vertical;min-height:96px}
-fieldset{border:0;padding:0;margin:0}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-#bk .pills label{margin:0;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:999px;background:var(--field);cursor:pointer}
-#bk .pills input{width:auto;min-height:0;accent-color:#13294b}
-#bk .pills label:has(input:checked){border-color:var(--btn);background:color-mix(in srgb,var(--btn) 12%,var(--field))}
-#send{margin-top:18px;justify-self:start}
-@media(max-width:600px){#send{justify-self:stretch}}
-.pv{position:sticky;top:84px;align-self:start}
-@media(max-width:759px){.pv{position:static}}
-.pv-h{font-weight:700;margin:0 0 10px}
-.chat{background:light-dark(#efe7dd,#0f1a14);border:1px solid var(--rule);border-radius:16px;padding:18px;display:flex}
-.bubble{background:light-dark(#dcf5d9,#1f4a30);color:var(--ink);border-radius:12px 12px 4px 12px;padding:14px 16px;white-space:pre-wrap;font-size:15.5px;line-height:1.55;margin-left:auto;max-width:94%;overflow-wrap:anywhere}
-.grid3{max-width:1240px;margin:24px auto 0;display:grid;gap:clamp(24px,4vw,48px)}
-@media(min-width:760px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.grp+.grp{margin-top:30px}
-.grp h3{color:var(--mtext);font-size:21px;font-weight:600;padding-bottom:8px;border-bottom:2px solid var(--metal)}
-.grp ul{list-style:none;margin:0;padding:0}
-.grp li{padding:10px 0;border-bottom:1px solid var(--rule)}
-.grp li small{display:block;color:var(--muted);font-size:14px;line-height:1.45}
-.cred{display:grid;grid-template-columns:minmax(9em,max-content) 1fr;margin:16px 0 0;border-top:1px solid var(--rule)}
-.cred dt,.cred dd{margin:0;padding:12px 0;border-bottom:1px solid var(--rule)}
-.cred dt{color:var(--muted);padding-right:24px}
+.btn-ghost{background:rgba(255,255,255,.04);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-line{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.btn:focus-visible,.seg button:focus-visible,.mchip:focus-visible,.day:focus-visible,.tchip:focus-visible,.car-btn:focus-visible,.dots button:focus-visible,.back:focus-visible,.linkbtn:focus-visible,.dock a:focus-visible,.car:focus-visible{outline:3px solid #4d8fe8;outline-offset:2px}
+.rp{position:absolute;border-radius:50%;background:currentColor;opacity:.22;transform:scale(0);pointer-events:none;animation:rp .6s ease-out forwards}
+@keyframes rp{to{transform:scale(1);opacity:0}}
+
+/* reveal */
+.js [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 2px rgba(16,30,54,.05),0 14px 30px -20px rgba(16,30,54,.3)}
+
+/* today */
+.today{position:relative;z-index:2;margin-top:-68px}
+.today-card{padding:20px 20px 18px}
+.tt{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.tt h2{font-size:19px;font-weight:700;color:var(--navy)}
+.tt span{color:var(--muted);font-size:14.5px}
+.track{position:relative;height:14px;margin:30px 0 8px;border-radius:999px;background:#edf0f4}
+.tseg{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);border-radius:999px;transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease);transition-delay:calc(var(--i)*.16s + .2s)}
+.tseg.o{background:var(--navy)}
+.tseg.c{background:var(--steel)}
+.today.in .tseg{transform:scaleX(1)}
+.now{position:absolute;top:50%;left:0;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fff;border:3px solid #2f6fde;box-shadow:0 2px 6px rgba(0,0,0,.25);opacity:0;transition:left 1.3s .7s var(--ease),opacity .4s .7s}
+.now span{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:#2f6fde;color:#fff;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.today.in .now{left:var(--now,0%);opacity:1}
+.now.off{display:none}
+.ticks{position:relative;height:20px;font-size:13px;color:var(--muted)}
+.ticks>span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.ticks>span:first-child{transform:none}
+.ticks>span:last-child{transform:none;right:0;left:auto!important}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.slot{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#f1f4f8;font-size:14.5px;font-weight:600;transition:background .4s,color .4s}
+.slot i{width:8px;height:8px;border-radius:50%;flex:none}
+.slot .o{background:var(--navy)}
+.slot .c{background:var(--steel)}
+.slot.cur{background:var(--navy);color:#fff}
+.slot.cur .o{background:#fff}
+.tnote{margin:12px 0 0;color:var(--muted);font-size:15px}
+
+/* sections */
+.sec{padding-block:clamp(56px,11vw,100px)}
+.sec-head{margin-bottom:22px}
+
+/* carousel */
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px max(var(--g),calc(50% - 590px)) 20px;scroll-padding-inline:max(var(--g),calc(50% - 590px));scrollbar-width:none;outline:none}
+.car::-webkit-scrollbar{display:none}
+.pcard{flex:0 0 min(84%,350px);scroll-snap-align:start;padding:22px 20px 18px;transform:scale(var(--s,1));opacity:var(--o,1);transition:transform .25s linear,opacity .25s linear}
+.pc-ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:#eef2f8;color:var(--navy);margin-bottom:16px}
+.pcard h3{font-size:22px;font-weight:600;color:var(--navy);line-height:1.25}
+.pcard ul{list-style:none;margin:12px 0 0;padding:0}
+.pcard li{padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.4}
+.pcard li small{display:block;margin-top:2px;color:var(--muted);font-size:13.5px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tags span{padding:6px 11px;border-radius:999px;background:#f1f4f8;font-size:14px;font-weight:600}
+.car-ctl{display:flex;align-items:center;gap:12px}
+.dots{display:flex;justify-content:center;flex:1}
+.dots button{width:26px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:8px;height:8px;border-radius:999px;background:#c5cdd8;transition:width .4s var(--ease),background .4s}
+.dots button.on::before{width:24px;background:var(--navy)}
+.car-btn{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:transform .2s,opacity .3s}
+.car-btn:active{transform:scale(.92)}
+.hint{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;color:var(--muted);font-size:14px;font-weight:600;transition:opacity .5s}
+.hint svg{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.hint.gone{opacity:0}
+@media(min-width:900px){.hint{display:none}}
+
+/* booking */
+.stepper{max-width:640px;padding:18px 18px 22px;overflow:hidden}
+@media(min-width:900px){.bk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start}.bk .sec-head{position:sticky;top:110px}}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.prog i{position:relative;height:4px;border-radius:999px;background:#e6eaf0;overflow:hidden}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .55s var(--ease)}
+.prog i.on::after{transform:scaleX(1)}
+.st-head{display:flex;align-items:center;gap:10px;min-height:44px;margin:12px 0 4px}
+.back{width:42px;height:42px;flex:none;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:opacity .3s,transform .3s}
+.back.hide{opacity:0;pointer-events:none;transform:translateX(-8px);width:0;border:0;margin-right:-10px}
+.st-label{font-size:14px;font-weight:700;color:var(--muted)}
+.vp{position:relative;overflow:hidden;transition:height .5s var(--ease)}
+.trackx{display:flex;align-items:flex-start;transition:transform .55s var(--ease)}
+.panel{flex:0 0 100%;padding:4px 2px 4px}
+.panel h3{font-size:22px;font-weight:700;color:var(--navy);margin:0 0 14px;line-height:1.3}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mchip{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font:inherit;font-weight:700;font-size:15.5px;line-height:1.3;color:var(--ink);text-align:left;cursor:pointer;transition:border-color .25s,background .25s,transform .18s}
+.mchip svg{color:var(--navy)}
+.mchip[aria-pressed=true]{border-color:var(--navy);background:#eef2f8}
+.mchip:active{transform:scale(.97)}
+.days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 10px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{position:relative;overflow:hidden;flex:0 0 70px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:0;padding:9px 2px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font:inherit;color:var(--ink);cursor:pointer;transition:background .3s,border-color .3s,color .3s,transform .18s}
+.day:active{transform:scale(.95)}
+.day b{font-size:22px;line-height:1.2}
+.day span{font-size:12.5px;line-height:1.35;color:var(--muted);transition:color .3s;white-space:nowrap}
+.day.wk{background:#f7f8fa}
+.day[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.day[aria-pressed=true] span{color:#d5dde8}
+.lbl{font-weight:700;margin:14px 0 8px}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.tchip{position:relative;overflow:hidden;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.tchip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.wknote{margin:12px 0 0;font-size:14.5px;color:#8a4b0f;min-height:0}
+.field{margin-top:6px}
+.field label{display:block;font-weight:700;margin:10px 0 6px}
+input,textarea{font:inherit;font-size:16px;width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+textarea{min-height:92px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(19,41,75,.12)}
+.chat{margin-top:18px;background:#efe7dd;border-radius:16px;padding:14px;display:flex}
+.bubble{margin-left:auto;max-width:94%;background:#dcf5d9;border-radius:14px 14px 4px 14px;padding:12px 14px;white-space:pre-wrap;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.bubble.pop{animation:pop .5s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+.next{margin-top:18px;width:100%}
+.fine{margin:10px 0 0;font-size:14px;color:var(--muted)}
+
+/* courts and enrolment */
+.two{display:grid;gap:36px}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.courts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.court{position:relative;overflow:hidden;min-height:160px;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 18px;border-radius:var(--r);background:linear-gradient(160deg,#1a355f,#0b1a31);color:#fff}
+.court svg{position:absolute;top:16px;right:14px;color:var(--steel)}
+.court b{font-size:clamp(21px,5.4vw,28px);font-weight:600;line-height:1.2}
+.court span{font-size:14px;color:#cdd6e2}
+.court::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.12) 50%,rgba(255,255,255,0) 60%);transform:translateX(-100%);transition:transform 1.4s .4s var(--ease)}
+.in .court::after{transform:translateX(100%)}
+.year{display:flex;align-items:center;gap:16px;margin:18px 0 8px}
+.year b{display:inline-flex;overflow:hidden;font-size:clamp(56px,15vw,80px);line-height:1;font-weight:600;color:var(--navy)}
+.dg{display:inline-block}
+.js .dg{transform:translateY(105%)}
+.in .dg{transform:none;transition:transform .9s var(--ease);transition-delay:calc(var(--i)*.09s + .25s)}
+.year span{font-weight:600;color:var(--muted);line-height:1.35}
+.cred{margin:12px 0 0;display:grid;grid-template-columns:minmax(8.5em,max-content) 1fr;border-top:1px solid var(--line)}
+.cred dt,.cred dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.cred dt{color:var(--muted);padding-right:18px;font-size:15px}
 .cred dd{font-weight:600}
 .cred dd span span{display:block}
 @media(max-width:480px){.cred{grid-template-columns:1fr}.cred dt{border-bottom:0;padding-bottom:0}.cred dd{padding-top:2px}}
-.courts{display:grid;gap:16px;margin-top:16px}
-.court{background:var(--mar);color:#f5f8fc;border:3px solid var(--metal);border-radius:6px;padding:20px 24px}
-.court b{display:block;font-size:clamp(24px,2.6vw,30px);font-weight:600;line-height:1.25}
-.foot{background:var(--mar);color:#f5f8fc}
+
+/* office */
+.office{display:grid;overflow:hidden}
+@media(min-width:860px){.office{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.mapart{position:relative;min-height:220px;background:#e8edf3;overflow:hidden}
+.mapart svg.m{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);color:var(--navy);animation:bob 2.4s ease-in-out infinite}
+.pring{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:2px solid var(--navy);animation:ping 2.2s ease-out infinite}
+@keyframes bob{50%{transform:translate(-50%,-112%)}}
+.off-body{padding:22px 20px}
+.off-body address{font-style:normal;font-size:18px;line-height:1.55;margin:8px 0 16px}
+.row-btns{display:flex;flex-wrap:wrap;gap:10px}
+.row-btns .btn{min-height:48px;font-size:15.5px}
+.clist{list-style:none;margin:18px 0 0;padding:0}
+.clist li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.ic{width:42px;height:42px;flex:none;border-radius:12px;background:#eef2f8;color:var(--navy);display:grid;place-items:center}
+.clist a{font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.clist small{display:block;color:var(--muted);font-size:13.5px}
+
+/* footer */
+.foot{background:var(--navy-d);color:#e7edf5;padding:48px var(--g) calc(112px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){.foot{padding-bottom:56px}}
 .foot .wrap{display:grid;gap:14px}
-.foot p{margin:0;max-width:78ch}
-.linkbtn{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;min-height:44px;justify-self:start}
-.gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:rgba(8,14,24,.74)}
+.fname{font-size:21px;font-weight:600;color:#fff;display:flex;align-items:center;gap:10px}
+.foot p{margin:0;max-width:75ch;font-size:15px;line-height:1.6;color:#c9d3df}
+.linkbtn{justify-self:start;min-height:44px;padding:0;border:0;background:none;font:inherit;font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px max(4vw,12px) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
+.dock.show{transform:none}
+.dock a{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;border-radius:14px;font-weight:700;font-size:13.5px;text-decoration:none;transition:transform .18s}
+.dock a:active{transform:scale(.95)}
+.d1{background:#eef2f8;color:var(--navy)}
+.d2{background:var(--wa);color:#fff}
+.d3{background:var(--navy);color:#fff}
+@media(min-width:900px){.dock{display:none}}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:40;transform:translate(-50%,20px);opacity:0;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;pointer-events:none;transition:opacity .35s,transform .35s var(--ease);white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* gate: intro + disclaimer sheet */
+.gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .75s var(--ease),opacity .45s}
 .gate[hidden]{display:none}
-.gbox{width:min(100%,600px);max-height:calc(100% - 16px);overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:clamp(20px,4vw,32px)}
-.gbox p{margin:0 0 14px}
-.ghead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
-.ghead h2{margin:0}
-.gbox ul{margin:0 0 18px;padding-left:20px}
+.gate-bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 30%,#22426f 0%,rgba(34,66,111,0) 70%),linear-gradient(170deg,#13294b,#0a1730)}
+.gate.reopen .gate-bg{background:rgba(8,16,30,.62)}
+.sp{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;color:#fff;text-align:center;transition:transform .7s var(--ease)}
+.gate.ask .sp{transform:translateY(-24%) scale(.84)}
+.gate.reopen .sp{display:none}
+.sp-emb{color:#c9d2dc}
+.sp-emb path,.sp-emb circle{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s var(--ease) forwards}
+.sp-emb circle{animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sp-name{font-size:clamp(26px,7.4vw,42px);font-weight:600;line-height:1.15;opacity:0;animation:up .8s .55s var(--ease) forwards}
+.sp-role{font-family:"Cinzel","Noto Serif Telugu",serif;letter-spacing:.2em;color:#c9d3df;opacity:0;animation:up .8s .8s var(--ease) forwards}
+[data-lang=te] .sp-role{letter-spacing:0}
+.sheet{position:relative;z-index:1;width:min(100%,560px);max-height:86%;overflow:auto;margin-inline:auto;padding:10px 22px calc(22px + env(safe-area-inset-bottom,0px));border-radius:24px 24px 0 0;background:#fff;color:var(--ink);transform:translateY(105%);transition:transform .65s var(--ease)}
+.gate.ask .sheet{transform:none}
+.grab{width:42px;height:5px;border-radius:99px;background:#d6dce4;margin:4px auto 14px}
+.sh-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sh-head h2{font-size:24px;color:var(--navy)}
+.sheet p{margin:0 0 12px}
+.sheet ul{margin:0 0 18px;padding-left:20px}
+.sheet li{margin-bottom:4px}
 #agree{width:100%}
+.gate.leave{transform:translateY(-100%)}
+.gate.fade{opacity:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top">
+<header class="bar" id="bar">
   <a class="brand" href="#top" aria-label="Home">
     <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v21M10 27h12M5 9h22M6 9l-3 8M6 9l3 8M26 9l-3 8M26 9l3 8"/><path d="M2.5 17q3.5 4 7 0zM22.5 17q3.5 4 7 0z"/></g><circle cx="16" cy="4.5" r="1.8" fill="currentColor"/></svg>
-    <span><span lang="en">N. Syamala Devi<span class="hide-s">, Senior Advocate</span></span><span lang="te">ని. శ్యామల దేవి<span class="hide-s">, సీనియర్ న్యాయవాది</span></span></span>
+    <span><span lang="en">N. Syamala Devi</span><span lang="te">ని. శ్యామల దేవి</span></span>
   </a>
   <nav class="nav" aria-label="Sections">
-    <a href="#hours"><span lang="en">Hours</span><span lang="te">సమయాలు</span></a>
-    <a href="#book"><span lang="en">Appointment</span><span lang="te">అపాయింట్‌మెంట్</span></a>
+    <a href="#today"><span lang="en">Hours</span><span lang="te">సమయాలు</span></a>
     <a href="#practice"><span lang="en">Practice</span><span lang="te">కేసులు</span></a>
-    <a href="#enrol"><span lang="en">Enrolment</span><span lang="te">నమోదు</span></a>
+    <a href="#book"><span lang="en">Appointment</span><span lang="te">అపాయింట్‌మెంట్</span></a>
+    <a href="#office"><span lang="en">Office</span><span lang="te">కార్యాలయం</span></a>
   </nav>
-  <div class="seg" role="group" aria-label="Language">
-    <button type="button" data-setlang="0" aria-pressed="true">English</button>
-    <button type="button" data-setlang="1" aria-pressed="false">తెలుగు</button>
-  </div>
+  <div class="seg" role="group" aria-label="Language"><span class="seg-ind"></span><button type="button" data-setlang="0" aria-pressed="true">EN</button><button type="button" data-setlang="1" aria-pressed="false">తెలుగు</button></div>
 </header>
 
-<main id="top">
-<section class="hero band">
+<main>
+<section class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
   <div class="hero-in">
-    <div class="plaque">
-      <div class="pl-name disp"><span lang="en">Smt. Nimmala Syamala Devi</span><span lang="te">శ్రీమతి నిమ్మల శ్యామల దేవి</span></div>
-      <div class="pl-deg disp"><span lang="en">B.A., B.L.</span><span lang="te">బి.ఎ., బి.ఎల్.</span></div>
-      <div class="pl-rule"></div>
-      <div class="pl-role disp"><span lang="en">Senior Advocate</span><span lang="te">సీనియర్ న్యాయవాది</span></div>
-      <div class="pl-sub"><span lang="en"><span class="nw">Courts at Macherla &amp; Gurazala</span> · <span class="nw">Enrolled 1993</span></span><span lang="te"><span class="nw">మాచర్ల &amp; గురజాల కోర్టులు</span> · <span class="nw">1993లో నమోదు</span></span></div>
+    <div class="pw" id="pw">
+      <div class="plaque h-anim" style="--i:0">
+        <div class="pl-name disp"><span lang="en">Smt. Nimmala Syamala Devi</span><span lang="te">శ్రీమతి నిమ్మల శ్యామల దేవి</span></div>
+        <div class="pl-deg disp"><span lang="en">B.A., B.L.</span><span lang="te">బి.ఎ., బి.ఎల్.</span></div>
+        <div class="pl-rule"></div>
+        <div class="pl-role disp"><span lang="en">Senior Advocate</span><span lang="te">సీనియర్ న్యాయవాది</span></div>
+        <div class="pl-sub"><span lang="en"><span class="nw">Courts at Macherla &amp; Gurazala</span> · <span class="nw">Enrolled 1993</span></span><span lang="te"><span class="nw">మాచర్ల &amp; గురజాల కోర్టులు</span> · <span class="nw">1993లో నమోదు</span></span></div>
+      </div>
     </div>
     <div class="act">
-      <p class="status" id="status"><i class="dot"></i><span id="status-t"></span></p>
-      <a class="btn btn-light" href="tel:+918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span lang="en">Call</span><span lang="te">కాల్ చేయండి</span></a>
-      <a class="btn btn-wa" id="wa-quick" href="https://wa.me/918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.7L5 21l4.3-2.1c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"/></svg>WhatsApp</a>
-      <a class="btn btn-line" href="#book"><span lang="en">Book an appointment</span><span lang="te">అపాయింట్‌మెంట్ బుక్ చేయండి</span></a>
-      <p class="act-num">+91 80969 93546<br>syamaladevinimmala@gmail.com</p>
+      <p class="status h-anim" style="--i:1"><i class="dot" id="dot"></i><span id="status-t"></span></p>
+      <div class="act-row h-anim" style="--i:2">
+        <a class="btn btn-white" href="tel:+918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span lang="en">Call</span><span lang="te">కాల్ చేయండి</span></a>
+        <a class="btn btn-wa wa-link" href="https://wa.me/918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.7L5 21l4.3-2.1c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"/></svg>WhatsApp</a>
+      </div>
+      <a class="btn btn-ghost h-anim" style="--i:3" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span lang="en">Book an appointment</span><span lang="te">అపాయింట్‌మెంట్ బుక్ చేయండి</span></a>
     </div>
   </div>
 </section>
 
-<section class="band" id="hours">
-  <div class="two">
-    <div>
-      <h2><span lang="en">Office hours</span><span lang="te">కార్యాలయ సమయాలు</span></h2>
-      <p class="muted" style="margin:0"><span lang="en">Monday to Friday</span><span lang="te">సోమవారం నుండి శుక్రవారం వరకు</span></p>
-      <ol class="sched">
-        <li data-slot="off1"><b><span lang="en">8 – 10 am</span><span lang="te">ఉదయం 8 – 10</span></b><span><span lang="en">In office</span><span lang="te">కార్యాలయంలో</span><em class="now-b"><span lang="en">Now</span><span lang="te">ఇప్పుడు</span></em></span></li>
-        <li data-slot="court"><b><span lang="en">10 am – 5 pm</span><span lang="te">ఉదయం 10 – సాయంత్రం 5</span></b><span><span lang="en">In court at Macherla or Gurazala</span><span lang="te">మాచర్ల లేదా గురజాల కోర్టులో</span><em class="now-b"><span lang="en">Now</span><span lang="te">ఇప్పుడు</span></em></span></li>
-        <li data-slot="off2"><b><span lang="en">6 – 9 pm</span><span lang="te">సాయంత్రం 6 – రాత్రి 9</span></b><span><span lang="en">In office</span><span lang="te">కార్యాలయంలో</span><em class="now-b"><span lang="en">Now</span><span lang="te">ఇప్పుడు</span></em></span></li>
-      </ol>
-      <p style="margin:0 0 8px"><strong><span lang="en">Saturday &amp; Sunday:</span><span lang="te">శని, ఆదివారాలు:</span></strong> <span lang="en">the office is open. Please call to fix a time.</span><span lang="te">కార్యాలయం తెరిచి ఉంటుంది. సమయం కోసం ముందుగా కాల్ చేయండి.</span></p>
-      <p class="muted" style="margin:0"><span lang="en">You can walk in during office hours, or call before coming.</span><span lang="te">కార్యాలయ సమయాల్లో నేరుగా రావచ్చు, లేదా ముందుగా కాల్ చేసి రావచ్చు.</span></p>
+<section class="today wrap" id="today" data-reveal>
+  <div class="card today-card">
+    <div class="tt"><h2><span lang="en">Today at the office</span><span lang="te">ఈరోజు కార్యాలయ సమయాలు</span></h2><span id="today-d"></span></div>
+    <div class="track" role="img" aria-label="Office 8 to 10 am, court 10 am to 5 pm, office 6 to 9 pm">
+      <i class="tseg o" style="--l:0%;--w:15.4%;--i:0"></i>
+      <i class="tseg c" style="--l:15.4%;--w:53.8%;--i:1"></i>
+      <i class="tseg o" style="--l:76.9%;--w:23.1%;--i:2"></i>
+      <i class="now" id="now"><span lang="en">Now</span><span lang="te">ఇప్పుడు</span></i>
     </div>
-    <div class="office">
-      <h2><span lang="en">Office</span><span lang="te">కార్యాలయం</span></h2>
-      <address><span lang="en">13-1-10, 2nd Ward, 13th Ward,<br>KCP Colony, Macherla,<br>Andhra Pradesh 522426</span><span lang="te">13-1-10, 2వ వార్డు, 13వ వార్డు,<br>కె.సి.పి. కాలనీ, మాచర్ల,<br>ఆంధ్రప్రదేశ్ 522426</span></address>
-      <a class="btn btn-mar" href="https://maps.app.goo.gl/iSbyC4PMkearqf3s5"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span lang="en">Open in Google Maps</span><span lang="te">గూగుల్ మ్యాప్స్‌లో చూడండి</span></a>
-      <dl class="kv">
-        <dt><span lang="en">Phone &amp; WhatsApp</span><span lang="te">ఫోన్ &amp; వాట్సాప్</span></dt><dd><a href="tel:+918096993546">+91 80969 93546</a></dd>
-        <dt><span lang="en">Email</span><span lang="te">ఈమెయిల్</span></dt><dd><a href="mailto:syamaladevinimmala@gmail.com">syamaladevinimmala@gmail.com</a></dd>
-      </dl>
+    <div class="ticks"><span style="left:0"><span lang="en">8 am</span><span lang="te">ఉ. 8</span></span><span style="left:15.4%"><span lang="en">10 am</span><span lang="te">ఉ. 10</span></span><span style="left:69.2%"><span lang="en">5 pm</span><span lang="te">సా. 5</span></span><span style="left:100%"><span lang="en">9 pm</span><span lang="te">రా. 9</span></span></div>
+    <div class="slots">
+      <span class="slot" data-slot="off1"><i class="o"></i><span lang="en">8–10 am · Office</span><span lang="te">ఉ. 8–10 · కార్యాలయం</span></span>
+      <span class="slot" data-slot="court"><i class="c"></i><span lang="en">10 am–5 pm · In court</span><span lang="te">ఉ. 10–సా. 5 · కోర్టులో</span></span>
+      <span class="slot" data-slot="off2"><i class="o"></i><span lang="en">6–9 pm · Office</span><span lang="te">సా. 6–రా. 9 · కార్యాలయం</span></span>
     </div>
+    <p class="tnote" id="tnote"></p>
   </div>
 </section>
 
-<section class="band tint" id="book">
-  <div class="wrap">
-    <h2><span lang="en">Book an appointment</span><span lang="te">అపాయింట్‌మెంట్ బుక్ చేయండి</span></h2>
-    <p class="lead"><span lang="en">Fill this in and send it on WhatsApp. Your appointment is fixed when the office replies.</span><span lang="te">ఈ వివరాలు నింపి వాట్సాప్‌లో పంపండి. కార్యాలయం నుండి జవాబు వచ్చిన తర్వాత మీ అపాయింట్‌మెంట్ ఖరారు అవుతుంది.</span></p>
+<section class="sec" id="practice">
+  <div class="wrap sec-head" data-reveal>
+    <h2 class="h2"><span lang="en">Areas of practice</span><span lang="te">ప్రాక్టీస్ విభాగాలు</span></h2>
+    <p class="lead"><span lang="en">Civil and criminal matters at the courts in Macherla and Gurazala, and legal documents of all kinds.</span><span lang="te">మాచర్ల, గురజాల కోర్టులలో సివిల్, క్రిమినల్ కేసులు, అన్ని రకాల న్యాయ పత్రాల తయారీ.</span></p>
   </div>
-  <div class="two">
-    <form id="bk" novalidate>
-      <label for="bk-name"><span lang="en">Your name</span><span lang="te">మీ పేరు</span></label>
-      <input id="bk-name" autocomplete="name">
-      <label for="bk-matter"><span lang="en">What is it about?</span><span lang="te">ఏ విషయం గురించి?</span></label>
-      <select id="bk-matter">
-        <option value="civil">Civil case</option>
-        <option value="criminal">Criminal case or bail</option>
-        <option value="family">Family, maintenance or divorce</option>
-        <option value="land">Land, property or land records</option>
-        <option value="docs">Preparing a document</option>
-        <option value="advice">Legal advice or title verification</option>
-        <option value="other">Other</option>
-      </select>
-      <label for="bk-date"><span lang="en">Preferred day</span><span lang="te">మీకు వీలైన రోజు</span></label>
-      <input type="date" id="bk-date">
-      <fieldset>
-        <legend><span lang="en">Preferred time</span><span lang="te">మీకు వీలైన సమయం</span></legend>
-        <div class="pills">
-          <label><input type="radio" name="bk-time" value="am"><span lang="en">Morning, 8–10 am</span><span lang="te">ఉదయం 8–10</span></label>
-          <label><input type="radio" name="bk-time" value="pm" checked><span lang="en">Evening, 6–9 pm</span><span lang="te">సాయంత్రం 6–9</span></label>
-          <label><input type="radio" name="bk-time" value="any"><span lang="en">Any time</span><span lang="te">ఏ సమయమైనా</span></label>
+  <div class="car" id="car" tabindex="0" aria-label="Areas of practice" data-reveal style="--i:1">
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9.7 21V10M14.3 21V10M2 10l10-6 10 6"/></svg></div>
+      <h3><span lang="en">Civil cases</span><span lang="te">సివిల్ కేసులు</span></h3>
+      <ul>
+        <li><span lang="en">Land and property disputes</span><span lang="te">భూమి, ఆస్తి వివాదాలు</span><small><span lang="en">Injunction, title, boundary</span><span lang="te">ఇంజంక్షన్, హక్కు, సరిహద్దు</span></small></li>
+        <li><span lang="en">Partition suits</span><span lang="te">ఆస్తి పంపకం దావాలు</span></li>
+        <li><span lang="en">Money recovery, loans, promissory notes</span><span lang="te">డబ్బు వసూలు, అప్పులు, ప్రామిసరీ నోట్లు</span></li>
+        <li><span lang="en">Rent and eviction</span><span lang="te">అద్దె, ఖాళీ చేయించే కేసులు</span></li>
+        <li><span lang="en">Succession certificates and legal heirs</span><span lang="te">వారసత్వ ధృవపత్రాలు, చట్టబద్ధ వారసులు</span></li>
+        <li><span lang="en">Bank loan and recovery matters</span><span lang="te">బ్యాంకు రుణాలు, వసూలు వ్యవహారాలు</span></li>
+        <li><span lang="en">Consumer complaints</span><span lang="te">వినియోగదారుల ఫిర్యాదులు</span></li>
+      </ul>
+    </article>
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></div>
+      <h3><span lang="en">Land records</span><span lang="te">భూ రికార్డులు</span></h3>
+      <ul>
+        <li><span lang="en">Pattadar passbook</span><span lang="te">పట్టాదారు పాస్‌బుక్</span></li>
+        <li><span lang="en">Mutation</span><span lang="te">మ్యుటేషన్</span></li>
+        <li><span lang="en">1-B and adangal</span><span lang="te">1-బి, అడంగల్</span></li>
+        <li><span lang="en">Checking land documents before you buy</span><span lang="te">భూమి కొనే ముందు దస్తావేజుల పరిశీలన</span><small><span lang="en">Title verification</span><span lang="te">టైటిల్ వెరిఫికేషన్</span></small></li>
+      </ul>
+    </article>
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3><span lang="en">Criminal cases</span><span lang="te">క్రిమినల్ కేసులు</span></h3>
+      <ul>
+        <li><span lang="en">Criminal cases</span><span lang="te">క్రిమినల్ కేసులు</span></li>
+        <li><span lang="en">Bail and anticipatory bail</span><span lang="te">బెయిల్, ముందస్తు బెయిల్</span></li>
+        <li><span lang="en">Cheque bounce cases</span><span lang="te">చెక్ బౌన్స్ కేసులు</span></li>
+      </ul>
+    </article>
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></div>
+      <h3><span lang="en">Family cases</span><span lang="te">కుటుంబ కేసులు</span></h3>
+      <ul>
+        <li><span lang="en">Divorce and other family cases</span><span lang="te">విడాకులు, ఇతర కుటుంబ కేసులు</span></li>
+        <li><span lang="en">Maintenance</span><span lang="te">భరణం కేసులు</span><small><span lang="en">For wife, children or parents</span><span lang="te">భార్య, పిల్లలు లేదా తల్లిదండ్రుల కోసం</span></small></li>
+        <li><span lang="en">Domestic violence cases</span><span lang="te">గృహ హింస కేసులు</span></li>
+      </ul>
+    </article>
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+      <h3><span lang="en">Documents prepared</span><span lang="te">తయారు చేసే పత్రాలు</span></h3>
+      <div class="tags">
+        <span><span lang="en">Legal notices &amp; replies</span><span lang="te">లీగల్ నోటీసులు &amp; జవాబులు</span></span>
+        <span><span lang="en">Sale deeds</span><span lang="te">సేల్ డీడ్లు</span></span>
+        <span><span lang="en">Sale agreements</span><span lang="te">అమ్మకపు ఒప్పందాలు</span></span>
+        <span><span lang="en">Gift deeds</span><span lang="te">గిఫ్ట్ డీడ్లు</span></span>
+        <span><span lang="en">Wills</span><span lang="te">వీలునామాలు</span></span>
+        <span><span lang="en">Partition deeds</span><span lang="te">పంపకం దస్తావేజులు</span></span>
+        <span><span lang="en">Rent &amp; lease agreements</span><span lang="te">అద్దె &amp; లీజు ఒప్పందాలు</span></span>
+        <span>GPA</span>
+        <span><span lang="en">Affidavits</span><span lang="te">అఫిడవిట్లు</span></span>
+        <span><span lang="en">Mortgage deeds</span><span lang="te">తనఖా దస్తావేజులు</span></span>
+        <span><span lang="en">Settlement deeds</span><span lang="te">సెటిల్‌మెంట్ దస్తావేజులు</span></span>
+      </div>
+    </article>
+    <article class="pcard card">
+      <div class="pc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg></div>
+      <h3><span lang="en">Advice and more</span><span lang="te">సలహా &amp; ఇతర సేవలు</span></h3>
+      <ul>
+        <li><span lang="en">Legal advice, even if you don't want to file a case</span><span lang="te">న్యాయ సలహా, కేసు వేయకపోయినా</span></li>
+        <li><span lang="en">Motor accident claims</span><span lang="te">మోటారు వాహన ప్రమాద పరిహారం కేసులు</span></li>
+        <li><span lang="en">Appeals</span><span lang="te">అప్పీళ్లు</span></li>
+      </ul>
+    </article>
+  </div>
+  <div class="wrap car-ctl">
+    <button type="button" class="car-btn" id="prev" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <div class="dots" id="dots"></div>
+    <button type="button" class="car-btn" id="next" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+  </div>
+  <p class="hint" id="hint"><span lang="en">Swipe to see more</span><span lang="te">మరిన్ని చూడటానికి స్వైప్ చేయండి</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+</section>
+
+<section class="sec" id="book" style="padding-top:0">
+  <div class="wrap bk">
+  <div class="sec-head" data-reveal>
+    <h2 class="h2"><span lang="en">Book an appointment</span><span lang="te">అపాయింట్‌మెంట్ బుక్ చేయండి</span></h2>
+    <p class="lead"><span lang="en">Three quick steps. Your request reaches the office on WhatsApp, and the appointment is fixed when the office replies.</span><span lang="te">మూడు చిన్న దశలు. మీ అభ్యర్థన వాట్సాప్ ద్వారా కార్యాలయానికి చేరుతుంది. కార్యాలయం జవాబు ఇచ్చిన తర్వాత అపాయింట్‌మెంట్ ఖరారు అవుతుంది.</span></p>
+  </div>
+  <div data-reveal style="--i:1">
+    <div class="card stepper">
+      <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="st-head">
+        <button type="button" class="back hide" id="st-back" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <span class="st-label" id="st-label"></span>
+      </div>
+      <div class="vp" id="vp">
+        <div class="trackx" id="trackx">
+          <div class="panel">
+            <h3><span lang="en">What is it about?</span><span lang="te">ఏ విషయం గురించి?</span></h3>
+            <div class="mgrid">
+              <button type="button" class="mchip" data-v="civil" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9.7 21V10M14.3 21V10M2 10l10-6 10 6"/></svg><span><span lang="en">Civil case</span><span lang="te">సివిల్ కేసు</span></span></button>
+              <button type="button" class="mchip" data-v="criminal" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span><span lang="en">Criminal or bail</span><span lang="te">క్రిమినల్, బెయిల్</span></span></button>
+              <button type="button" class="mchip" data-v="family" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg><span><span lang="en">Family case</span><span lang="te">కుటుంబ కేసు</span></span></button>
+              <button type="button" class="mchip" data-v="land" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span><span lang="en">Land or property</span><span lang="te">భూమి, ఆస్తి</span></span></button>
+              <button type="button" class="mchip" data-v="docs" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span><span lang="en">A document</span><span lang="te">పత్రం తయారీ</span></span></button>
+              <button type="button" class="mchip" data-v="advice" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg><span><span lang="en">Advice or other</span><span lang="te">సలహా, ఇతర</span></span></button>
+            </div>
+          </div>
+          <div class="panel">
+            <h3><span lang="en">When would you like to come?</span><span lang="te">ఎప్పుడు రావాలనుకుంటున్నారు?</span></h3>
+            <div class="days" id="days" aria-label="Day"></div>
+            <p class="lbl"><span lang="en">Time</span><span lang="te">సమయం</span></p>
+            <div class="times">
+              <button type="button" class="tchip" data-t="am" aria-pressed="false"><span lang="en">Morning, 8–10 am</span><span lang="te">ఉదయం 8–10</span></button>
+              <button type="button" class="tchip" data-t="pm" aria-pressed="true"><span lang="en">Evening, 6–9 pm</span><span lang="te">సాయంత్రం 6–9</span></button>
+              <button type="button" class="tchip" data-t="any" aria-pressed="false"><span lang="en">Any time</span><span lang="te">ఏ సమయమైనా</span></button>
+            </div>
+            <p class="wknote" id="wknote" hidden><span lang="en">Weekend: the office will confirm a time with you.</span><span lang="te">వారాంతం: కార్యాలయం మీకు సమయం తెలియజేస్తుంది.</span></p>
+            <button type="button" class="btn btn-navy next" id="to3" aria-disabled="true"><span lang="en">Continue</span><span lang="te">కొనసాగించండి</span></button>
+          </div>
+          <div class="panel">
+            <h3><span lang="en">Your details</span><span lang="te">మీ వివరాలు</span></h3>
+            <div class="field"><label for="bk-name"><span lang="en">Your name</span><span lang="te">మీ పేరు</span></label><input id="bk-name" autocomplete="name"></div>
+            <div class="field"><label for="bk-note"><span lang="en">A few words about your matter (optional)</span><span lang="te">మీ విషయం గురించి క్లుప్తంగా (ఐచ్ఛికం)</span></label><textarea id="bk-note" rows="3"></textarea></div>
+            <div class="chat"><div class="bubble" id="preview"></div></div>
+            <a class="btn btn-wa next" id="send" href="https://wa.me/918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.7L5 21l4.3-2.1c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"/></svg><span lang="en">Send on WhatsApp</span><span lang="te">వాట్సాప్‌లో పంపండి</span></a>
+            <p class="fine"><span lang="en">WhatsApp opens with this message; nothing is sent until you press send there. Fees are discussed at the consultation.</span><span lang="te">ఈ సందేశంతో వాట్సాప్ తెరుచుకుంటుంది; అక్కడ మీరు పంపు నొక్కే వరకు ఏదీ పంపబడదు. ఫీజు వివరాలు సంప్రదింపు సమయంలో తెలియజేస్తారు.</span></p>
+          </div>
         </div>
-      </fieldset>
-      <label for="bk-note"><span lang="en">A few words about your matter (optional)</span><span lang="te">మీ విషయం గురించి క్లుప్తంగా (ఐచ్ఛికం)</span></label>
-      <textarea id="bk-note" rows="3"></textarea>
-      <a class="btn btn-wa" id="send" href="https://wa.me/918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.7L5 21l4.3-2.1c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"/></svg><span lang="en">Send on WhatsApp</span><span lang="te">వాట్సాప్‌లో పంపండి</span></a>
-      <p class="muted small" style="margin:8px 0 0"><span lang="en">Fees are discussed at the consultation. You can also call +91 80969 93546.</span><span lang="te">ఫీజు వివరాలు సంప్రదింపు సమయంలో తెలియజేస్తారు. +91 80969 93546 కి కాల్ కూడా చేయవచ్చు.</span></p>
-    </form>
-    <div class="pv">
-      <p class="pv-h"><span lang="en">Your WhatsApp message</span><span lang="te">మీ వాట్సాప్ సందేశం</span></p>
-      <div class="chat"><div class="bubble" id="preview"></div></div>
-      <p class="muted small"><span lang="en">WhatsApp opens with this message. Nothing is sent until you press send there.</span><span lang="te">ఈ సందేశంతో వాట్సాప్ తెరుచుకుంటుంది. అక్కడ మీరు పంపు నొక్కే వరకు ఏదీ పంపబడదు.</span></p>
+      </div>
     </div>
+  </div>
   </div>
 </section>
 
-<section class="band" id="practice">
-  <div class="wrap">
-    <h2><span lang="en">Areas of practice</span><span lang="te">ప్రాక్టీస్ విభాగాలు</span></h2>
-    <p class="lead" style="margin:0"><span lang="en">Civil and criminal matters at the courts in Macherla and Gurazala, and legal documents of all kinds.</span><span lang="te">మాచర్ల, గురజాల కోర్టులలో సివిల్, క్రిమినల్ కేసులు, అన్ని రకాల న్యాయ పత్రాల తయారీ.</span></p>
-  </div>
-  <div class="grid3">
-    <div>
-      <div class="grp">
-        <h3><span lang="en">Civil cases</span><span lang="te">సివిల్ కేసులు</span></h3>
-        <ul>
-          <li><span lang="en">Land and property disputes</span><span lang="te">భూమి, ఆస్తి వివాదాలు</span><small><span lang="en">Injunction, title, boundary</span><span lang="te">ఇంజంక్షన్, హక్కు, సరిహద్దు</span></small></li>
-          <li><span lang="en">Partition suits</span><span lang="te">ఆస్తి పంపకం దావాలు</span></li>
-          <li><span lang="en">Money recovery, loans, promissory notes</span><span lang="te">డబ్బు వసూలు, అప్పులు, ప్రామిసరీ నోట్లు</span></li>
-          <li><span lang="en">Rent and eviction</span><span lang="te">అద్దె, ఖాళీ చేయించే కేసులు</span></li>
-          <li><span lang="en">Succession certificates and legal heir matters</span><span lang="te">వారసత్వ ధృవపత్రాలు, చట్టబద్ధ వారసుల వ్యవహారాలు</span></li>
-          <li><span lang="en">Bank loan and recovery matters</span><span lang="te">బ్యాంకు రుణాలు, వసూలు వ్యవహారాలు</span></li>
-          <li><span lang="en">Consumer complaints</span><span lang="te">వినియోగదారుల ఫిర్యాదులు</span></li>
-          <li><span lang="en">Land records</span><span lang="te">భూ రికార్డుల వ్యవహారాలు</span><small><span lang="en">Pattadar passbook, mutation, 1-B, adangal</span><span lang="te">పట్టాదారు పాస్‌బుక్, మ్యుటేషన్, 1-బి, అడంగల్</span></small></li>
-          <li><span lang="en">Motor accident claims</span><span lang="te">మోటారు వాహన ప్రమాద పరిహారం కేసులు</span></li>
-        </ul>
+<section class="sec" id="enrol" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap two">
+    <div data-reveal>
+      <h2 class="h2"><span lang="en">Courts</span><span lang="te">కోర్టులు</span></h2>
+      <div class="courts">
+        <div class="court"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v21M10 27h12M5 9h22M6 9l-3 8M6 9l3 8M26 9l-3 8M26 9l3 8"/><path d="M2.5 17q3.5 4 7 0zM22.5 17q3.5 4 7 0z"/></g></svg><b><span lang="en">Macherla</span><span lang="te">మాచర్ల</span></b><span><span lang="en">Courts at Macherla</span><span lang="te">మాచర్ల కోర్టులు</span></span></div>
+        <div class="court"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v21M10 27h12M5 9h22M6 9l-3 8M6 9l3 8M26 9l-3 8M26 9l3 8"/><path d="M2.5 17q3.5 4 7 0zM22.5 17q3.5 4 7 0z"/></g></svg><b><span lang="en">Gurazala</span><span lang="te">గురజాల</span></b><span><span lang="en">Courts at Gurazala</span><span lang="te">గురజాల కోర్టులు</span></span></div>
       </div>
+      <p class="muted" style="margin:12px 0 0"><span lang="en">Palnadu District, Andhra Pradesh</span><span lang="te">పల్నాడు జిల్లా, ఆంధ్రప్రదేశ్</span></p>
     </div>
-    <div>
-      <div class="grp">
-        <h3><span lang="en">Criminal cases</span><span lang="te">క్రిమినల్ కేసులు</span></h3>
-        <ul>
-          <li><span lang="en">Criminal cases</span><span lang="te">క్రిమినల్ కేసులు</span></li>
-          <li><span lang="en">Bail and anticipatory bail</span><span lang="te">బెయిల్, ముందస్తు బెయిల్</span></li>
-          <li><span lang="en">Cheque bounce cases</span><span lang="te">చెక్ బౌన్స్ కేసులు</span></li>
-        </ul>
-      </div>
-      <div class="grp">
-        <h3><span lang="en">Family cases</span><span lang="te">కుటుంబ కేసులు</span></h3>
-        <ul>
-          <li><span lang="en">Divorce and other family cases</span><span lang="te">విడాకులు, ఇతర కుటుంబ కేసులు</span></li>
-          <li><span lang="en">Maintenance</span><span lang="te">భరణం కేసులు</span><small><span lang="en">For wife, children or parents</span><span lang="te">భార్య, పిల్లలు లేదా తల్లిదండ్రుల కోసం</span></small></li>
-          <li><span lang="en">Domestic violence cases</span><span lang="te">గృహ హింస కేసులు</span></li>
-        </ul>
-      </div>
-      <div class="grp">
-        <h3><span lang="en">Advice and appeals</span><span lang="te">సలహా, అప్పీళ్లు</span></h3>
-        <ul>
-          <li><span lang="en">Legal advice, even if you don't want to file a case</span><span lang="te">న్యాయ సలహా, కేసు వేయకపోయినా</span></li>
-          <li><span lang="en">Checking land documents before you buy</span><span lang="te">భూమి కొనే ముందు దస్తావేజుల పరిశీలన</span><small><span lang="en">Title verification</span><span lang="te">టైటిల్ వెరిఫికేషన్</span></small></li>
-          <li><span lang="en">Appeals</span><span lang="te">అప్పీళ్లు</span></li>
-        </ul>
-      </div>
-    </div>
-    <div>
-      <div class="grp">
-        <h3><span lang="en">Documents prepared</span><span lang="te">తయారు చేసే పత్రాలు</span></h3>
-        <ul>
-          <li><span lang="en">Legal notices and replies to notices</span><span lang="te">లీగల్ నోటీసులు, వాటికి జవాబులు</span></li>
-          <li><span lang="en">Sale deeds and sale agreements</span><span lang="te">సేల్ డీడ్లు, అమ్మకపు ఒప్పందాలు</span></li>
-          <li><span lang="en">Gift deeds</span><span lang="te">గిఫ్ట్ డీడ్లు (దాన పత్రాలు)</span></li>
-          <li><span lang="en">Wills</span><span lang="te">వీలునామాలు</span></li>
-          <li><span lang="en">Partition deeds</span><span lang="te">పంపకం దస్తావేజులు</span></li>
-          <li><span lang="en">Rent and lease agreements</span><span lang="te">అద్దె, లీజు ఒప్పందాలు</span></li>
-          <li><span lang="en">General Power of Attorney (GPA)</span><span lang="te">జనరల్ పవర్ ఆఫ్ అటార్నీ (GPA)</span></li>
-          <li><span lang="en">Affidavits</span><span lang="te">అఫిడవిట్లు</span></li>
-          <li><span lang="en">Mortgage deeds</span><span lang="te">తనఖా దస్తావేజులు</span></li>
-          <li><span lang="en">Settlement deeds</span><span lang="te">సెటిల్‌మెంట్ దస్తావేజులు</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band tint" id="enrol">
-  <div class="two">
-    <div>
-      <h2><span lang="en">Enrolment and qualifications</span><span lang="te">నమోదు వివరాలు, విద్యార్హతలు</span></h2>
+    <div data-reveal style="--i:1">
+      <h2 class="h2"><span lang="en">Enrolment and qualifications</span><span lang="te">నమోదు వివరాలు, విద్యార్హతలు</span></h2>
+      <div class="year"><b aria-label="1993"><span class="dg" style="--i:0">1</span><span class="dg" style="--i:1">9</span><span class="dg" style="--i:2">9</span><span class="dg" style="--i:3">3</span></b><span><span lang="en">Enrolled as an advocate<br>10 February 1993</span><span lang="te">న్యాయవాదిగా నమోదు<br>10 ఫిబ్రవరి 1993</span></span></div>
       <dl class="cred">
         <dt><span lang="en">Enrolment number</span><span lang="te">నమోదు సంఖ్య</span></dt><dd>AP/167/1993</dd>
-        <dt><span lang="en">Date of enrolment</span><span lang="te">నమోదు తేదీ</span></dt><dd><span lang="en">10 February 1993</span><span lang="te">10 ఫిబ్రవరి 1993</span></dd>
         <dt><span lang="en">State Bar Council</span><span lang="te">రాష్ట్ర బార్ కౌన్సిల్</span></dt><dd><span lang="en">Bar Council of Andhra Pradesh</span><span lang="te">ఆంధ్రప్రదేశ్ బార్ కౌన్సిల్</span></dd>
         <dt><span lang="en">Bar Association</span><span lang="te">బార్ అసోసియేషన్</span></dt><dd><span lang="en">Gurazala (earlier Macherla)</span><span lang="te">గురజాల (మునుపు మాచర్ల)</span></dd>
         <dt><span lang="en">Qualifications</span><span lang="te">విద్యార్హతలు</span></dt><dd><span lang="en"><span>B.A., J.M.J. College for Women, Tenali</span><span>B.L., Sri Padmavati Mahila Visvavidyalayam, Tirupati</span></span><span lang="te"><span>బి.ఎ., జె.ఎం.జె. మహిళా కళాశాల, తెనాలి</span><span>బి.ఎల్., శ్రీ పద్మావతి మహిళా విశ్వవిద్యాలయం, తిరుపతి</span></span></dd>
       </dl>
     </div>
-    <div>
-      <h2><span lang="en">Courts</span><span lang="te">కోర్టులు</span></h2>
-      <div class="courts">
-        <div class="court"><b><span lang="en">Macherla</span><span lang="te">మాచర్ల</span></b><span lang="en">Courts at Macherla</span><span lang="te">మాచర్ల కోర్టులు</span></div>
-        <div class="court"><b><span lang="en">Gurazala</span><span lang="te">గురజాల</span></b><span lang="en">Courts at Gurazala</span><span lang="te">గురజాల కోర్టులు</span></div>
+  </div>
+</section>
+
+<section class="sec" id="office">
+  <div class="wrap sec-head" data-reveal>
+    <h2 class="h2"><span lang="en">Visit the office</span><span lang="te">కార్యాలయానికి రండి</span></h2>
+  </div>
+  <div class="wrap" data-reveal style="--i:1">
+    <div class="card office">
+      <div class="mapart" aria-hidden="true">
+        <svg class="m" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><rect width="400" height="260" fill="#e8edf3"/><g fill="#dbe2ea"><rect x="18" y="20" width="110" height="70" rx="8"/><rect x="150" y="20" width="90" height="70" rx="8"/><rect x="262" y="20" width="120" height="70" rx="8"/><rect x="18" y="112" width="70" height="56" rx="8"/><rect x="262" y="112" width="120" height="56" rx="8"/><rect x="18" y="190" width="150" height="56" rx="8"/><rect x="190" y="190" width="90" height="56" rx="8"/><rect x="302" y="190" width="80" height="56" rx="8"/></g><rect x="110" y="112" width="130" height="56" rx="8" fill="#d4e4d6"/><g stroke="#ffffff" stroke-width="12" fill="none" stroke-linecap="round"><path d="M-10 101H410M-10 179H410M139 -10V270M251 -10V270"/></g><path d="M-10 236C90 220 150 250 230 232S360 210 410 222" stroke="#c9d9ec" stroke-width="10" fill="none"/></svg>
+        <span class="pring"></span>
+        <svg class="pin" width="42" height="42" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
       </div>
-      <p class="muted" style="margin:12px 0 0"><span lang="en">Palnadu District, Andhra Pradesh</span><span lang="te">పల్నాడు జిల్లా, ఆంధ్రప్రదేశ్</span></p>
+      <div class="off-body">
+        <address><span lang="en">13-1-10, 2nd Ward, 13th Ward,<br>KCP Colony, Macherla,<br>Andhra Pradesh 522426</span><span lang="te">13-1-10, 2వ వార్డు, 13వ వార్డు,<br>కె.సి.పి. కాలనీ, మాచర్ల,<br>ఆంధ్రప్రదేశ్ 522426</span></address>
+        <div class="row-btns">
+          <a class="btn btn-navy" href="https://maps.app.goo.gl/iSbyC4PMkearqf3s5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg><span lang="en">Directions</span><span lang="te">దారి చూపించు</span></a>
+          <button type="button" class="btn btn-line" id="copy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span lang="en">Copy address</span><span lang="te">చిరునామా కాపీ</span></button>
+        </div>
+        <ul class="clist">
+          <li><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span><small><span lang="en">Phone &amp; WhatsApp</span><span lang="te">ఫోన్ &amp; వాట్సాప్</span></small><a href="tel:+918096993546">+91 80969 93546</a></span></li>
+          <li><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><span><small><span lang="en">Email</span><span lang="te">ఈమెయిల్</span></small><a href="mailto:syamaladevinimmala@gmail.com">syamaladevinimmala@gmail.com</a></span></li>
+          <li><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small><span lang="en">Office hours</span><span lang="te">కార్యాలయ సమయాలు</span></small><b><span lang="en">Mon–Fri 8–10 am, 6–9 pm · Sat &amp; Sun: call first</span><span lang="te">సోమ–శుక్ర ఉ. 8–10, సా. 6–9 · శని, ఆది: ముందుగా కాల్ చేయండి</span></b></span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="foot band">
+<footer class="foot">
   <div class="wrap">
+    <div class="fname"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#a3adb8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v21M10 27h12M5 9h22M6 9l-3 8M6 9l3 8M26 9l-3 8M26 9l3 8"/><path d="M2.5 17q3.5 4 7 0zM22.5 17q3.5 4 7 0z"/></g></svg><span><span lang="en">Nimmala Syamala Devi</span><span lang="te">నిమ్మల శ్యామల దేవి</span></span></div>
     <p><span lang="en">As per Bar Council of India rules, this website gives only the information advocates are permitted to share. It is not an advertisement and not legal advice.</span><span lang="te">బార్ కౌన్సిల్ ఆఫ్ ఇండియా నియమాల ప్రకారం ఈ వెబ్‌సైట్‌లో అనుమతించిన సమాచారం మాత్రమే ఉంది. ఇది ప్రకటన కాదు, న్యాయ సలహా కాదు.</span></p>
     <p><span lang="en">I hereby declare that the information given on this website is true. Nimmala Syamala Devi, Senior Advocate.</span><span lang="te">ఈ వెబ్‌సైట్‌లో ఇచ్చిన సమాచారం నిజమైనదని నేను ప్రకటిస్తున్నాను. నిమ్మల శ్యామల దేవి, సీనియర్ న్యాయవాది.</span></p>
     <button type="button" class="linkbtn" id="show-disc"><span lang="en">Read the full disclaimer</span><span lang="te">పూర్తి డిస్క్లైమర్ చదవండి</span></button>
   </div>
 </footer>
 
+<nav class="dock" id="dock" aria-label="Quick actions">
+  <a class="d1" href="tel:+918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span lang="en">Call</span><span lang="te">కాల్</span></a>
+  <a class="d2 wa-link" href="https://wa.me/918096993546"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.7L5 21l4.3-2.1c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z"/></svg>WhatsApp</a>
+  <a class="d3" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span lang="en">Book</span><span lang="te">బుక్</span></a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <div class="gate" id="gate" hidden>
-  <div class="gbox" role="dialog" aria-modal="true" aria-labelledby="g-t">
-    <div class="ghead">
-      <h2 id="g-t"><span lang="en">Disclaimer</span><span lang="te">డిస్క్లైమర్</span></h2>
-      <div class="seg" role="group" aria-label="Language">
-        <button type="button" data-setlang="0" aria-pressed="true">English</button>
-        <button type="button" data-setlang="1" aria-pressed="false">తెలుగు</button>
-      </div>
+  <div class="gate-bg"></div>
+  <div class="sp" aria-hidden="true">
+    <svg class="sp-emb" width="78" height="78" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M16 5v21M10 27h12"/><path pathLength="1" d="M5 9h22"/><path pathLength="1" d="M6 9l-3 8M6 9l3 8M2.5 17q3.5 4 7 0z"/><path pathLength="1" d="M26 9l-3 8M26 9l3 8M22.5 17q3.5 4 7 0z"/><circle pathLength="1" cx="16" cy="4.5" r="1.6"/></g></svg>
+    <div class="sp-name disp"><span lang="en">Smt. Nimmala<br>Syamala Devi</span><span lang="te">శ్రీమతి నిమ్మల<br>శ్యామల దేవి</span></div>
+    <div class="sp-role"><span lang="en">Senior Advocate</span><span lang="te">సీనియర్ న్యాయవాది</span></div>
+  </div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+    <div class="grab"></div>
+    <div class="sh-head">
+      <h2 id="sh-t"><span lang="en">Disclaimer</span><span lang="te">డిస్క్లైమర్</span></h2>
+      <div class="seg solid" role="group" aria-label="Language"><span class="seg-ind"></span><button type="button" data-setlang="0" aria-pressed="true">EN</button><button type="button" data-setlang="1" aria-pressed="false">తెలుగు</button></div>
     </div>
     <p><span lang="en">The Bar Council of India does not allow advocates to advertise or ask for work. This website only gives the details the Bar Council of India permits: name, contact details, enrolment details, qualifications and areas of practice.</span><span lang="te">బార్ కౌన్సిల్ ఆఫ్ ఇండియా నియమాల ప్రకారం న్యాయవాదులు ప్రకటనలు ఇవ్వకూడదు, పని కోసం అభ్యర్థించకూడదు. ఈ వెబ్‌సైట్‌లో బార్ కౌన్సిల్ ఆఫ్ ఇండియా అనుమతించిన వివరాలు మాత్రమే ఉన్నాయి: పేరు, సంప్రదింపు వివరాలు, నమోదు వివరాలు, విద్యార్హతలు, ప్రాక్టీస్ విభాగాలు.</span></p>
     <p style="margin-bottom:6px"><span lang="en">By pressing “I agree”, you confirm that:</span><span lang="te">“నేను అంగీకరిస్తున్నాను” నొక్కడం ద్వారా మీరు ఇవి ధృవీకరిస్తున్నారు:</span></p>
@@ -355,7 +583,7 @@ fieldset{border:0;padding:0;margin:0}
       <li><span lang="en">no one from this office has contacted you to ask for work;</span><span lang="te">పని కోసం ఈ కార్యాలయం నుండి ఎవరూ మిమ్మల్ని సంప్రదించలేదు;</span></li>
       <li><span lang="en">nothing here is legal advice, and visiting this website does not make you a client.</span><span lang="te">ఇందులోని సమాచారం న్యాయ సలహా కాదు, ఈ వెబ్‌సైట్ చూడటం వల్ల మీరు క్లయింట్ అవ్వరు.</span></li>
     </ul>
-    <button type="button" class="btn btn-mar" id="agree"><span lang="en">I agree</span><span lang="te">నేను అంగీకరిస్తున్నాను</span></button>
+    <button type="button" class="btn btn-navy" id="agree"><span lang="en">I agree</span><span lang="te">నేను అంగీకరిస్తున్నాను</span></button>
   </div>
 </div>
 
@@ -363,72 +591,217 @@ fieldset{border:0;padding:0;margin:0}
 {
 const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
+const H=document.documentElement;
+const RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PH='918096993546';
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
-const MAT={civil:['Civil case','సివిల్ కేసు'],criminal:['Criminal case or bail','క్రిమినల్ కేసు లేదా బెయిల్'],family:['Family, maintenance or divorce','కుటుంబ కేసు, భరణం లేదా విడాకులు'],land:['Land, property or land records','భూమి, ఆస్తి లేదా భూ రికార్డులు'],docs:['Preparing a document','పత్రం / దస్తావేజు తయారీ'],advice:['Legal advice or title verification','న్యాయ సలహా లేదా టైటిల్ పరిశీలన'],other:['Other','ఇతర విషయం']};
-const TIM={am:['Morning, 8–10 am','ఉదయం 8–10'],pm:['Evening, 6–9 pm','సాయంత్రం 6–9'],any:['Any time','ఏ సమయమైనా']};
-const TX={hello:['Namaskaram Madam,\nI would like to book an appointment.','నమస్కారం మేడమ్,\nనాకు అపాయింట్‌మెంట్ కావాలి.'],name:['Name','పేరు'],matter:['Matter','విషయం'],day:['Preferred day','వీలైన రోజు'],time:['Preferred time','వీలైన సమయం'],note:['Details','వివరాలు']};
-const ST={pre:['Office opens at 8 am today','ఈరోజు ఉదయం 8కి కార్యాలయం తెరుస్తారు'],off1:['In office now, till 10 am','ఇప్పుడు కార్యాలయంలో ఉన్నారు, ఉదయం 10 వరకు'],court:['In court now. Office again from 6 pm','ఇప్పుడు కోర్టులో ఉన్నారు. సాయంత్రం 6 నుండి కార్యాలయంలో'],gap:['Office opens at 6 pm','సాయంత్రం 6కి కార్యాలయం తెరుస్తారు'],off2:['In office now, till 9 pm','ఇప్పుడు కార్యాలయంలో ఉన్నారు, రాత్రి 9 వరకు'],post:['Office closed for today','ఈరోజు కార్యాలయ సమయం ముగిసింది'],wk:['Weekend: please call to fix a time','వారాంతం: సమయం కోసం కాల్ చేయండి']};
 let L=ls.get('lang')==='te'?1:0;
 
-function slot(){
-  let d='Mon',m=0;
+const MAT={civil:['Civil case','సివిల్ కేసు'],criminal:['Criminal case or bail','క్రిమినల్ కేసు లేదా బెయిల్'],family:['Family, maintenance or divorce','కుటుంబ కేసు, భరణం లేదా విడాకులు'],land:['Land, property or land records','భూమి, ఆస్తి లేదా భూ రికార్డులు'],docs:['Preparing a document','పత్రం / దస్తావేజు తయారీ'],advice:['Advice or something else','సలహా లేదా ఇతర విషయం']};
+const TIM={am:['Morning, 8–10 am','ఉదయం 8–10'],pm:['Evening, 6–9 pm','సాయంత్రం 6–9'],any:['Any time','ఏ సమయమైనా']};
+const TX={hello:['Namaskaram Madam,\nI would like to book an appointment.','నమస్కారం మేడమ్,\nనాకు అపాయింట్‌మెంట్ కావాలి.'],name:['Name','పేరు'],matter:['Matter','విషయం'],day:['Preferred day','వీలైన రోజు'],time:['Preferred time','వీలైన సమయం'],note:['Details','వివరాలు'],today:['Today','ఈరోజు'],tmrw:['Tomorrow','రేపు'],step:['Step','దశ'],of:[' of 3',' / 3']};
+const ST={pre:['Office opens at 8 am today','ఈరోజు ఉదయం 8కి కార్యాలయం తెరుస్తారు'],off1:['In office now, till 10 am','ఇప్పుడు కార్యాలయంలో ఉన్నారు, ఉదయం 10 వరకు'],court:['In court now. Office again from 6 pm','ఇప్పుడు కోర్టులో ఉన్నారు. సాయంత్రం 6 నుండి కార్యాలయంలో'],gap:['Office opens at 6 pm','సాయంత్రం 6కి కార్యాలయం తెరుస్తారు'],off2:['In office now, till 9 pm','ఇప్పుడు కార్యాలయంలో ఉన్నారు, రాత్రి 9 వరకు'],post:['Office closed for today','ఈరోజు కార్యాలయ సమయం ముగిసింది'],wk:['Weekend: please call to fix a time','వారాంతం: సమయం కోసం కాల్ చేయండి']};
+const NOTE={wk:['Weekend: the office is open. Please call to fix a time.','వారాంతం: కార్యాలయం తెరిచి ఉంటుంది. సమయం కోసం ముందుగా కాల్ చేయండి.'],wd:['You can walk in during office hours, or call before coming.','కార్యాలయ సమయాల్లో నేరుగా రావచ్చు, లేదా ముందుగా కాల్ చేసి రావచ్చు.']};
+const TOAST={ok:['Address copied','చిరునామా కాపీ అయింది'],no:['Could not copy. Please copy it by hand.','కాపీ కాలేదు. చేతితో కాపీ చేయండి.']};
+const wa=t=>'https://wa.me/'+PH+'?text='+encodeURIComponent(t);
+
+function ist(){
+  let d='Mon',m=0,ds='';
   try{
-    const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
     const g=t=>(p.find(x=>x.type===t)||{}).value;
-    d=g('weekday');m=Number(g('hour'))*60+Number(g('minute'));
-  }catch(e){}
-  if(d==='Sat'||d==='Sun')return'wk';
+    d=g('weekday');m=Number(g('hour'))*60+Number(g('minute'));ds=g('year')+'-'+g('month')+'-'+g('day');
+  }catch(e){const n=new Date();ds=n.toISOString().slice(0,10)}
+  return{d,m,ds};
+}
+function slotOf(t){
+  if(t.d==='Sat'||t.d==='Sun')return'wk';
+  const m=t.m;
   if(m<480)return'pre';if(m<600)return'off1';if(m<1020)return'court';if(m<1080)return'gap';if(m<1260)return'off2';return'post';
 }
-function status(){
-  const s=slot();
-  $('#status-t').textContent=ST[s][L];
-  $('#status .dot').className='dot'+(s==='off1'||s==='off2'?' on':s==='court'?' court':'');
-  $$('.sched li').forEach(li=>li.classList.toggle('now',li.dataset.slot===s));
+function fmt(iso,o){
+  try{return new Date(iso+'T00:00:00Z').toLocaleDateString(L?'te-IN':'en-IN',Object.assign({timeZone:'UTC'},o))}catch(e){return iso}
 }
-function fmtDate(v){
-  if(!v)return'';
-  const dt=new Date(v+'T00:00:00');
-  if(isNaN(dt))return v;
-  try{return dt.toLocaleDateString(L?'te-IN':'en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return v}
+function status(){
+  const t=ist(),s=slotOf(t);
+  $('#status-t').textContent=ST[s][L];
+  $('#dot').className='dot'+(s==='off1'||s==='off2'?' on':s==='court'?' court':'');
+  $$('.slot').forEach(el=>el.classList.toggle('cur',el.dataset.slot===s));
+  const now=$('#now');
+  const inDay=s!=='wk'&&t.m>=480&&t.m<=1260;
+  now.classList.toggle('off',!inDay);
+  if(inDay)$('#today').style.setProperty('--now',((t.m-480)/780*100).toFixed(2)+'%');
+  $('#today-d').textContent=fmt(t.ds,{weekday:'long',day:'numeric',month:'long'});
+  $('#tnote').textContent=(s==='wk'?NOTE.wk:NOTE.wd)[L];
+}
+
+/* booking */
+const pick={mat:null,day:null,time:'pm'};
+let step=0;
+const vp=$('#vp'),tx=$('#trackx'),panels=$$('.panel');
+function fitH(){vp.style.height=panels[step].offsetHeight+'px'}
+function stepLabel(){$('#st-label').textContent=TX.step[L]+' '+(step+1)+TX.of[L]}
+function go(s){
+  step=Math.max(0,Math.min(2,s));
+  tx.style.transform='translateX('+(-100*step)+'%)';
+  $$('.prog i').forEach((i,k)=>i.classList.toggle('on',k<=step));
+  $('#st-back').classList.toggle('hide',step===0);
+  panels.forEach((p,k)=>{p.inert=k!==step;p.setAttribute('aria-hidden',String(k!==step))});
+  stepLabel();fitH();
+  if(step===2){build();const b=$('#preview');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}
+}
+function buildDays(){
+  const t=ist(),[y,mo,dd]=t.ds.split('-').map(Number),base=Date.UTC(y,mo-1,dd),box=$('#days');
+  box.textContent='';
+  for(let i=0;i<14;i++){
+    const dt=new Date(base+i*864e5),iso=dt.toISOString().slice(0,10),wd=dt.getUTCDay();
+    const b=document.createElement('button');
+    b.type='button';b.className='day'+(wd===0||wd===6?' wk':'');b.dataset.iso=iso;b.setAttribute('aria-pressed',String(pick.day===iso));
+    const a=document.createElement('span');a.textContent=i===0?TX.today[L]:i===1?TX.tmrw[L]:fmt(iso,{weekday:'short'});
+    const n=document.createElement('b');n.textContent=String(dt.getUTCDate());
+    const c=document.createElement('span');c.textContent=fmt(iso,{month:'short'});
+    b.append(a,n,c);box.append(b);
+  }
+}
+function syncDay(){
+  $$('.day').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.iso===pick.day)));
+  const sel=pick.day&&new Date(pick.day+'T00:00:00Z').getUTCDay();
+  $('#wknote').hidden=!(pick.day&&(sel===0||sel===6));
+  $('#to3').setAttribute('aria-disabled',String(!pick.day));
+  fitH();
 }
 function build(){
-  const name=$('#bk-name').value.trim(),mat=$('#bk-matter').value,day=$('#bk-date').value,note=$('#bk-note').value.trim();
-  const t=($('input[name="bk-time"]:checked')||{value:'pm'}).value;
-  const lines=[];
+  const name=$('#bk-name').value.trim(),note=$('#bk-note').value.trim(),lines=[];
   if(name)lines.push(TX.name[L]+': '+name);
-  lines.push(TX.matter[L]+': '+MAT[mat][L]);
-  if(day)lines.push(TX.day[L]+': '+fmtDate(day));
-  lines.push(TX.time[L]+': '+TIM[t][L]);
+  if(pick.mat)lines.push(TX.matter[L]+': '+MAT[pick.mat][L]);
+  if(pick.day)lines.push(TX.day[L]+': '+fmt(pick.day,{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
+  lines.push(TX.time[L]+': '+TIM[pick.time][L]);
   if(note)lines.push(TX.note[L]+': '+note);
   const msg=TX.hello[L]+'\n\n'+lines.join('\n');
   $('#preview').textContent=msg;
-  $('#send').href='https://wa.me/'+PH+'?text='+encodeURIComponent(msg);
+  $('#send').href=wa(msg);
+}
+$$('.mchip').forEach(b=>b.addEventListener('click',()=>{
+  pick.mat=b.dataset.v;
+  $$('.mchip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  setTimeout(()=>go(1),RM?0:260);
+}));
+$('#days').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;pick.day=b.dataset.iso;syncDay()});
+$$('.tchip').forEach(b=>b.addEventListener('click',()=>{pick.time=b.dataset.t;$$('.tchip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
+$('#to3').addEventListener('click',()=>{if(pick.day)go(2)});
+$('#st-back').addEventListener('click',()=>go(step-1));
+$('#bk-name').addEventListener('input',build);
+$('#bk-note').addEventListener('input',build);
+if('ResizeObserver' in window){const pro=new ResizeObserver(()=>fitH());panels.forEach(p=>pro.observe(p))}
+
+/* carousel */
+const car=$('#car'),cards=$$('.pcard'),dots=$('#dots');
+let active=0,craf=0;
+cards.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',String(i+1)+' / '+cards.length);b.addEventListener('click',()=>toCard(i));dots.append(b)});
+function toCard(i){
+  const c=cards[Math.max(0,Math.min(cards.length-1,i))];
+  const pl=parseFloat(getComputedStyle(car).paddingLeft)||0;
+  car.scrollTo({left:c.offsetLeft-pl,behavior:RM?'auto':'smooth'});
+}
+function carFx(){
+  craf=0;
+  const r=car.getBoundingClientRect(),pl=parseFloat(getComputedStyle(car).paddingLeft)||0;
+  const narrow=cards[0].offsetWidth>r.width*.6;
+  let best=0,bd=1e9;
+  cards.forEach((c,i)=>{
+    const cr=c.getBoundingClientRect(),d=(cr.left-(r.left+pl))/cr.width,ad=Math.abs(d);
+    if(ad<bd){bd=ad;best=i}
+    const k=narrow&&!RM?Math.min(ad,1.2):0;
+    c.style.setProperty('--s',String(1-k*.05));
+    c.style.setProperty('--o',String(1-k*.4));
+  });
+  if(car.scrollLeft+car.clientWidth>=car.scrollWidth-4)best=cards.length-1;
+  active=best;
+  [...dots.children].forEach((b,i)=>b.classList.toggle('on',i===best));
+  $('#prev').style.opacity=best===0?.4:1;
+  $('#next').style.opacity=best===cards.length-1?.4:1;
+}
+car.addEventListener('scroll',()=>{if(!craf)craf=requestAnimationFrame(carFx);if(car.scrollLeft>20)$('#hint').classList.add('gone')},{passive:true});
+$('#prev').addEventListener('click',()=>toCard(active-1));
+$('#next').addEventListener('click',()=>toCard(active+1));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();toCard(active+1)}if(e.key==='ArrowLeft'){e.preventDefault();toCard(active-1)}});
+addEventListener('resize',()=>{carFx();fitH()});
+
+/* reveal on scroll */
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06}):null;
+$$('[data-reveal]').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+/* header, dock, parallax */
+const bar=$('#bar'),dock=$('#dock'),hero=$('#top'),pw=$('#pw');
+let sraf=0;
+function onScroll(){
+  sraf=0;
+  const y=window.scrollY,hh=hero.offsetHeight;
+  bar.classList.toggle('solid',y>30);
+  dock.classList.toggle('show',y>hh*.55);
+  if(!RM&&y<hh)pw.style.transform='translateY('+(y*.12).toFixed(1)+'px)';
+}
+addEventListener('scroll',()=>{if(!sraf)sraf=requestAnimationFrame(onScroll)},{passive:true});
+
+/* ripple */
+document.addEventListener('pointerdown',e=>{
+  if(RM)return;
+  const t=e.target.closest('.btn,.mchip,.dock a,.day,.tchip');
+  if(!t)return;
+  const r=t.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,sp=document.createElement('span');
+  sp.className='rp';sp.style.width=sp.style.height=s+'px';sp.style.left=(e.clientX-r.left-s/2)+'px';sp.style.top=(e.clientY-r.top-s/2)+'px';
+  t.append(sp);setTimeout(()=>sp.remove(),650);
+});
+
+/* copy address */
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)}
+$('#copy').addEventListener('click',async()=>{
+  const a=L?'13-1-10, 2వ వార్డు, 13వ వార్డు, కె.సి.పి. కాలనీ, మాచర్ల, ఆంధ్రప్రదేశ్ 522426':'13-1-10, 2nd Ward, 13th Ward, KCP Colony, Macherla, Andhra Pradesh 522426';
+  try{await navigator.clipboard.writeText(a);toast(TOAST.ok[L])}catch(e){toast(TOAST.no[L])}
+});
+
+/* language */
+function applyLang(l){
+  L=l;H.dataset.lang=l?'te':'en';H.lang=l?'te':'en';
+  $$('[data-setlang]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.setlang)===l)));
+  $$('.wa-link').forEach(a=>{a.href=wa(TX.hello[l])});
+  ls.set('lang',l?'te':'en');
+  status();buildDays();syncDay();stepLabel();build();carFx();fitH();
 }
 function setLang(l){
-  L=l;
-  const h=document.documentElement;
-  h.dataset.lang=l?'te':'en';h.lang=l?'te':'en';
-  $$('[data-setlang]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.setlang)===l)));
-  $$('#bk-matter option').forEach(o=>{o.textContent=MAT[o.value][l]});
-  $('#wa-quick').href='https://wa.me/'+PH+'?text='+encodeURIComponent(TX.hello[l]);
-  ls.set('lang',l?'te':'en');
-  status();build();
+  if(l===L)return;
+  if(RM){applyLang(l);return}
+  H.classList.add('swap');
+  setTimeout(()=>{applyLang(l);requestAnimationFrame(()=>H.classList.remove('swap'))},200);
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-setlang]');if(b)setLang(Number(b.dataset.setlang))});
-const form=$('#bk');
-form.addEventListener('input',build);
-form.addEventListener('change',build);
-form.addEventListener('submit',e=>e.preventDefault());
-try{$('#bk-date').min=new Date().toISOString().slice(0,10)}catch(e){}
+
+/* intro + disclaimer */
 const gate=$('#gate');
-function openGate(){gate.hidden=false;document.body.classList.add('lock');$('#agree').focus()}
-function closeGate(){gate.hidden=true;document.body.classList.remove('lock');ls.set('bci-ok','1')}
+function start(){H.classList.add('ready');onScroll();carFx()}
+function openGate(mode){
+  gate.hidden=false;gate.className='gate '+mode;H.classList.add('lock');
+  if(mode==='reopen')requestAnimationFrame(()=>requestAnimationFrame(()=>gate.classList.add('ask')));
+}
+function ask(){gate.classList.add('ask');setTimeout(()=>{try{$('#agree').focus({preventScroll:true})}catch(e){}},RM?0:650)}
+function closeGate(){
+  ls.set('bci-ok','1');
+  const re=gate.classList.contains('reopen');
+  gate.classList.add(re?'fade':'leave');
+  H.classList.remove('lock');
+  setTimeout(()=>{gate.hidden=true;gate.className='gate'},RM?0:760);
+  if(!re)setTimeout(start,RM?0:250);
+}
 $('#agree').addEventListener('click',closeGate);
-$('#show-disc').addEventListener('click',openGate);
-setLang(L);
-if(ls.get('bci-ok')!=='1')openGate();
+$('#show-disc').addEventListener('click',()=>openGate('reopen'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!gate.hidden&&gate.classList.contains('reopen'))closeGate()});
+
+applyLang(L);go(0);
+if(ls.get('bci-ok')==='1'){
+  if(RM)start();
+  else{openGate('intro');setTimeout(()=>{gate.classList.add('leave');H.classList.remove('lock');setTimeout(()=>{gate.hidden=true;gate.className='gate'},760);setTimeout(start,250)},1300)}
+}else{openGate('intro');setTimeout(ask,RM?0:1350)}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{fitH();carFx()});
 const tick=setInterval(status,60000);
 }
 </script>
